@@ -1,0 +1,7 @@
+yyds_net_scan
+requests
+colorama
+fade
+dnspython
+python-whois
+ 
